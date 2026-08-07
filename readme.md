@@ -14,7 +14,50 @@ Driver fatigue and unawareness of accident-prone road stretches are major contri
 * Client–server design: mobile app for capture/interface, backend for processing
 * No specialized hardware required — works with a standard camera and GPS
 ## System Workflow
- 
+
+
+ +---------------------------+
+                          |        MOBILE APP          |
+                          |-----------------------------|
+                          |  Camera Feed   |  GPS Module |
+                          +--------+-------+------+------+
+                                   |              |
+                        Video Frames          Coordinates
+                                   |              |
+                                   v              v
+       +----------------------------------------------------------------+
+       |                        BACKEND                                 |
+       |  ------------------------------------------------------------  |
+       |  +----------------------+     +----------------------------+   |
+       |  | MediaPipe Face Mesh  |     |   Accident Zone Checker    |   |
+       |  | (468 landmarks)      |     |   (Haversine Formula)      |   |
+       |  +----------+-----------+     +-------------+--------------+
+       |             |                               |                  |
+       |             v                               v                  |
+       |  +----------------------+     +-----------------------------+  |
+       |  |   EAR / MAR Engine   |     |  Zone Distance <= 150 m ?   |  |
+       |  |  (Eye + Mouth ratio) |     |   -> WARNING_AHEAD          |  |
+       |  +----------+-----------+     +-------------+---------------+
+       |             |                               |                  |
+       |             v                               v                  |
+       |        DROWSY / ALERT                 ZONE WARNING             |
+       |             |                               |                  |
+       |             +---------------+---------------+                  |
+       |                             |                                  |
+       |                             v                                  |
+       |                +-----------------------------+                 |
+       |                |   RISK DECISION ENGINE      |                 |
+       |                |  Risk = Drowsy OR Zone_Warn |                 |
+       |                +---------------+-------------+                 |
+       +-------------------------------|--------------------------------+
+                                       |
+                                       v
+                          +----------------------------+
+                          |      ALERT GENERATOR       |
+                          |  Audio Alarm (real-time)   |
+                          +----------------------------+
+
+                          
 1. The mobile application captures live video of the driver's face.
 2. MediaPipe Face Mesh detects 468 facial landmark points per frame.
 3. Eye and mouth landmark coordinates are extracted from the mesh.
