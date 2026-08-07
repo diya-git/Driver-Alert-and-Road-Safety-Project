@@ -16,9 +16,9 @@ Driver fatigue and unawareness of accident-prone road stretches are major contri
 ## System Workflow
 
 
- +---------------------------+
-                          |        MOBILE APP          |
-                          |-----------------------------|
+                          +------------------------------+
+                          |        MOBILE APP            |
+                          |------------------------------|
                           |  Camera Feed   |  GPS Module |
                           +--------+-------+------+------+
                                    |              |
