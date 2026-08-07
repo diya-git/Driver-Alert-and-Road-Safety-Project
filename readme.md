@@ -68,18 +68,30 @@ Driver fatigue and unawareness of accident-prone road stretches are major contri
 ## Technologies Used
  
 **Language**
+
 * Python
+
+   
 **Computer Vision / ML**
+
 * MediaPipe (Face Mesh)
 * OpenCV
+
+  
 **Core Concepts**
+
 * Facial landmark detection
 * Eye Aspect Ratio (EAR)
 * Mouth Aspect Ratio (MAR)
 * Haversine distance calculation
 * GPS-based geofencing
+
+
 **Architecture**
+
 * Client–server model (mobile app + backend processing)
+
+  
 ## License
  
 This project is developed for academic purposes.
