@@ -4,8 +4,9 @@
  
 Driver fatigue and unawareness of accident-prone road stretches are major contributors to road accidents. Most existing driver-monitoring solutions depend on costly sensors or dedicated hardware, making them impractical for widespread use. This project tackles the problem with a lightweight, camera-based system that detects driver drowsiness through facial landmark analysis and warns drivers in advance when they approach known accident-prone zones, enabling safer and more informed driving decisions.
 
-**Demo video:** [https://youtu.be/csGY15K_yLA](https://youtu.be/Sw6G03-Utaw)
- 
+**Demo video:** [Click Here](https://youtu.be/Sw6G03-Utaw)
+
+YouTube URL: https://youtu.be/Sw6G03-Utaw
 ## Features
  
 * Real-time driver drowsiness detection
