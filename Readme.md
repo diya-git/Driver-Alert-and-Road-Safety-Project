@@ -97,4 +97,4 @@ YouTube URL: https://youtu.be/Sw6G03-Utaw
   
 ## License
  
-This project is developed for academic purposes.
+This project is developed for academic & educational purposes.
